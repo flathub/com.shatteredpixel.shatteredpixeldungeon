@@ -32,8 +32,8 @@ modules:
 
   sources:
   - type: file
-    url: https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Java.jar
-    sha256: 0976b88673e442e8ec054e00f21d77fff048db271d09a59bb247337695e883be
+    url: https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.4/ShatteredPD-v4.0.4-Java.jar
+    sha256: 1e98d7d7b15034c1853f83a177bb92fb2244810686fbfb259cc2f1197e0a8d7f
     dest-filename: com.shatteredpixel.shatteredpixeldungeon.jar
   - type: file
     path: com.shatteredpixel.shatteredpixeldungeon.sh
